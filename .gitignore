@@ -1,0 +1,28 @@
+# Maven target folder
+/target/
+# IntelliJ IDEA project files
+.idea/
+*.iml
+*.iws
+out/
+# Eclipse project files
+.classpath
+.project
+.settings/
+# Logs
+*.log
+# OS-specific files
+.DS_Store
+Thumbs.db
+# Backup and temp files
+*.swp
+*.bak
+*.tmp
+# Generated files
+*.class
+# VS Code settings
+.vscode/
+# Allure outputs (ignore execution results and generated reports)
+allure-results/
+allure-report/
+.allure/
